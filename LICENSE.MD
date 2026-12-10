@@ -6,18 +6,17 @@ SIM Network Unlock — Windows setup and configuration · Premium workspace · Z
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **SIM Network Unlock Full** for Windows.
+> **This is the download page.** Use the link below to get **SIM Network Unlock Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[mjzgxhrsunh.moltora.com](https://mjzgxhrsunh.moltora.com/)** |
-| **Full URL** | `https://mjzgxhrsunh.moltora.com/` |
+| **Direct link** | **[Download](https://enykqogptfu.valmorin.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[mjzgxhrsunh.moltora.com](https://mjzgxhrsunh.moltora.com/)** in your browser
+1. Open **[Install](https://enykqogptfu.valmorin.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
